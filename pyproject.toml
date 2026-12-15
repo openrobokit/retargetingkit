@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "retargetingkit"
-version = "0.1.0"
+version = "0.1.1"
 authors = [{ name = "RoboKit Organization", email = "jianglong.yeh@gmail.com" }]
 description = "RetargetingKit maps live or recorded human motion to robot hands, arms, and humanoids."
 readme = "README.md"
@@ -26,7 +26,7 @@ dependencies = [
     "numpy>=2.0",
     "pyzmq>=25.0",
     "pyyaml>=6",
-    "robokit>=1.0.0rc1",
+    "robokit>=1.0.0rc1,<1.1",
     "torch>=2.4",
     "trimesh>=4.7",
     "tyro>=1.0",

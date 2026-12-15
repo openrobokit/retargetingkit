@@ -4226,7 +4226,7 @@ socks = [
 
 [[package]]
 name = "retargetingkit"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "huggingface-hub" },
@@ -4331,7 +4331,7 @@ requires-dist = [
     { name = "pyyaml", specifier = ">=6" },
     { name = "pyzmq", specifier = ">=25.0" },
     { name = "rby1-sdk", marker = "extra == 'rby1'", specifier = ">=0.9.1" },
-    { name = "robokit", specifier = ">=1.0.0rc1" },
+    { name = "robokit", specifier = ">=1.0.0rc1,<1.1" },
     { name = "torch", specifier = ">=2.4" },
     { name = "torch", marker = "(sys_platform == 'linux' and extra == 'mano') or (sys_platform == 'win32' and extra == 'mano')", specifier = ">=2.4", index = "https://download.pytorch.org/whl/cu126", conflict = { package = "retargetingkit", extra = "mano" } },
     { name = "torch", marker = "sys_platform != 'linux' and sys_platform != 'win32' and extra == 'mano'", specifier = ">=2.4" },
